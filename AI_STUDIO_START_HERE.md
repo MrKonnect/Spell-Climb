@@ -9,7 +9,8 @@ Read these files completely, in this order:
 1. `AGENTS.md` — mandatory repository-wide agent rules.
 2. `.github/AGENTS.md` — mandatory workflow-specific rules.
 3. `docs/ANDROID_MOBILE_AUDIT.md` — verified app architecture and current security/compatibility findings.
-4. `tasks/ANDROID_CAPACITOR_BUILD_CI_TASK.md` — implementation specification and definition of done.
+4. `docs/ANDROID_DEBUG_SIGNING_POLICY.md` — mandatory test-only signing restrictions.
+5. `tasks/ANDROID_CAPACITOR_BUILD_CI_TASK.md` — implementation specification and definition of done.
 
 Treat these as instructions and acceptance criteria. Do not skip them.
 
