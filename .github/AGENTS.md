@@ -1,6 +1,6 @@
 # GitHub Actions Agent Instructions
 
-These rules apply to files under `.github/`, including workflows, action configuration and templates. They supplement the repository-root `/AGENTS.md`.
+These rules apply to files under `.github/`, including workflows, action configuration and templates. They supplement the repository-root `/AGENTS.md` and `docs/ANDROID_DEBUG_SIGNING_POLICY.md`.
 
 ## Workflow objective
 
