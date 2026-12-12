@@ -1,0 +1,129 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "Gamer account signed up with phone number and name",
+      "type": "object",
+      "properties": {
+        "phoneNumber": {
+          "type": "string",
+          "description": "E.164 or normalized phone number of the player"
+        },
+        "name": {
+          "type": "string",
+          "description": "Gamer player display name"
+        },
+        "username": {
+          "type": "string",
+          "description": "Unique or display climber username"
+        },
+        "countryCode": {
+          "type": "string",
+          "description": "ISO 3166-1 alpha-2 country code detected or chosen"
+        },
+        "countryName": {
+          "type": "string",
+          "description": "Name of the country"
+        },
+        "countryFlag": {
+          "type": "string",
+          "description": "Emoji flag of the country"
+        },
+        "gender": {
+          "type": "string",
+          "enum": ["male", "female", "non-binary", "other"]
+        },
+        "age": {
+          "type": "number"
+        },
+        "climber": {
+          "type": "string",
+          "enum": ["fox", "bear", "rabbit", "hiker"]
+        },
+        "highScore": {
+          "type": "number",
+          "description": "All time high score"
+        },
+        "highestCamp": {
+          "type": "string",
+          "description": "Highest mountain camp reached"
+        },
+        "totalWordsCompleted": {
+          "type": "number"
+        },
+        "currentStreak": {
+          "type": "number"
+        },
+        "bestStreak": {
+          "type": "number"
+        },
+        "flawlessLevels": {
+          "type": "number"
+        },
+        "storedWordsCount": {
+          "type": "number"
+        },
+        "createdAt": {
+          "type": "string",
+          "description": "ISO timestamp when account was created"
+        },
+        "lastActiveAt": {
+          "type": "string",
+          "description": "ISO timestamp of last activity"
+        }
+      },
+      "required": ["phoneNumber", "name", "countryCode"]
+    },
+    "UserStats": {
+      "title": "UserStats",
+      "description": "Climbing progress and statistics for a registered player",
+      "type": "object",
+      "properties": {
+        "phoneNumber": {
+          "type": "string"
+        },
+        "score": {
+          "type": "number"
+        },
+        "highScore": {
+          "type": "number"
+        },
+        "currentLevel": {
+          "type": "number"
+        },
+        "totalWordsCompleted": {
+          "type": "number"
+        },
+        "flawlessLevels": {
+          "type": "number"
+        },
+        "currentStreak": {
+          "type": "number"
+        },
+        "bestStreak": {
+          "type": "number"
+        },
+        "totalTimeSeconds": {
+          "type": "number"
+        },
+        "hintsUsedTotal": {
+          "type": "number"
+        },
+        "updatedAt": {
+          "type": "string"
+        }
+      },
+      "required": ["phoneNumber"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": "User",
+      "description": "Gamer records keyed by phone number or document ID"
+    },
+    "/stats/{userId}": {
+      "schema": "UserStats",
+      "description": "Game statistics per player"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Spell Climb",
+  "description": "A fun, colorful progressive spelling challenge game where players climb higher as words get longer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
