@@ -1,6 +1,6 @@
 # Spell Climb — Agent Operating Instructions
 
-These instructions apply to every AI coding agent working in this repository. Read this file before editing anything. Also read the nearest scoped `AGENTS.md` and the task file referenced below.
+These instructions apply to every AI coding agent working in this repository. Read this file before editing anything. Also read the nearest scoped `AGENTS.md`, `docs/ANDROID_DEBUG_SIGNING_POLICY.md`, and the task file referenced below.
 
 ## 1. Verified project baseline
 
