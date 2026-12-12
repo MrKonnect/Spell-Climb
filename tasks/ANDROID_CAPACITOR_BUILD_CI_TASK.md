@@ -99,6 +99,8 @@ Do not add a deployment or release step. Do not build an unsigned APK and then m
 
 ## Phase 4 — Temporary debug signing model
 
+Follow `docs/ANDROID_DEBUG_SIGNING_POLICY.md` as a mandatory signing policy for every CI and Gradle change.
+
 Use Android's normal Gradle **debug** build type. The Android Gradle Plugin automatically generates a local debug keystore when needed. GitHub-hosted runners are ephemeral, so the debug key created for a job is temporary to that runner.
 
 To reinforce the one-run test boundary:
